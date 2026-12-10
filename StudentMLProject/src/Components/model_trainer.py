@@ -1,4 +1,4 @@
-#we will try to get the data from any where .this is where the data is handalled
+#We will try to get the data from any where .This is where the data is processed
 import os
 import sys
 from dataclasses import dataclass
